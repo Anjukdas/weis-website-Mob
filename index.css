@@ -1,0 +1,171 @@
+/* =========================
+   Mobile-Only Layout (Assumed)
+========================= */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  padding: 1rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+/* =========================
+   Header & Navigation
+========================= */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+header .logo {
+  height: 40px;
+}
+
+header nav ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding-left: 0;
+}
+
+header nav ul li a {
+  text-decoration: none;
+  font-weight: 500;
+  color: #000;
+}
+
+header button {
+  align-self: stretch;
+  justify-content: center;
+}
+
+/* =========================
+   Hero Section
+========================= */
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.hero-img {
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Services Section
+========================= */
+.services-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.services-section .card-body h5 {
+  font-size: 1.1rem;
+}
+
+.services-section .service-link {
+  font-size: 0.9rem;
+}
+
+/* =========================
+   History Section
+========================= */
+.history-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.history-section .history-box {
+  background-color: #1f2a32;
+  color: #fff;
+  padding: 2rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.history-section .history-image {
+  width: 100%;
+  margin: 0;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* =========================
+   Blog Section (Wissenswertes)
+========================= */
+.wissenswertes-section {
+  margin-top: 2rem;
+  padding: 2rem;
+  background: #fff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.wissenswertes-section h2 {
+  font-size: 1.5rem;
+}
+
+.wissenswertes-section .blog-posts {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* =========================
+   Career Section
+========================= */
+.career-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.career-section h3 {
+  font-size: 1.3rem;
+}
+
+/* =========================
+   Footer
+========================= */
+footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  text-align: center;
+}
+
+footer img {
+  height: 35px;
+  margin-bottom: 1rem;
+}
+
+footer h5 {
+  margin-bottom: 0.3rem;
+}
+
+footer p {
+  font-size: 0.85rem;
+  color: #ccc;
+}
+
+footer hr {
+  opacity: 0.2;
+}
